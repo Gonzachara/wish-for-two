@@ -1,0 +1,297 @@
+.achievements-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    animation: fadeIn 0.3s forwards;
+}
+
+.achievements-modal-overlay.closing {
+    animation: fadeOut 0.3s forwards;
+}
+
+.achievements-modal {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 90%;
+    width: 400px;
+    position: relative;
+    opacity: 0;
+    transform: scale(0.9);
+    transition: all 0.3s ease-in-out;
+    animation: modalOpen 0.3s 0.1s forwards;
+    z-index: 9999 !important;
+}
+
+.achievements-modal.closing {
+    animation: modalClose 0.3s forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+@keyframes modalOpen {
+    from { 
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to { 
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes modalClose {
+    from { 
+        opacity: 1;
+        transform: scale(1);
+    }
+    to { 
+        opacity: 0;
+        transform: scale(0.9);
+    }
+}
+
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.points-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.points-display svg {
+    margin-right: 0.5rem;
+    color: gold;
+}
+
+.achievements-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.achievements-list li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+.achievements-list li.achieved {
+    background-color: #e6f7ff;
+    animation: achievementUnlock 0.5s ease-out;
+}
+
+@keyframes achievementUnlock {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.achievements-list li.not-achieved {
+    opacity: 0.5;
+}
+
+.achievements-list li svg {
+    margin-right: 1rem;
+}
+
+.checkmark {
+    margin-left: auto;
+    color: #52c41a;
+    font-weight: bold;
+}
+
+.level-display {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.level-progress {
+    width: 100%;
+    height: 10px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.progress {
+    height: 100%;
+    background-color: #4caf50;
+    border-radius: 5px;
+    transition: width 0.3s ease;
+}
+
+.level-up-animation {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    z-index: 1000;
+}
+
+.pagination-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.pagination-controls button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #007bff;
+}
+
+.pagination-controls button:disabled {
+    color: #ccc;
+    cursor: not-allowed;
+}
+
+.pagination-controls span {
+    font-weight: bold;
+}
+
+.progress-text {
+    font-size: 0.8em;
+    color: #666;
+    margin-top: 5px;
+}
+
+/* Estilos para modo oscuro */
+.dark .achievements-modal {
+    background-color: #1c1c1e;
+    color: #ffffff;
+}
+
+.dark .close-button {
+    color: #ffffff;
+}
+
+.dark .points-display svg {
+    color: #ffd700;
+}
+
+.dark .achievements-list li.achieved {
+    background-color: #1a3e4a;
+}
+
+.dark .achievements-list li.not-achieved {
+    opacity: 0.7;
+}
+
+.dark .checkmark {
+    color: #4cd964;
+}
+
+.dark .level-progress,
+.dark .progress-bar {
+    background-color: #3a3a3c;
+}
+
+.dark .progress {
+    background-color: #32d74b;
+}
+
+.dark .level-up-animation {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.dark .pagination-controls button {
+    color: #0a84ff;
+}
+
+.dark .pagination-controls button:disabled {
+    color: #666;
+}
+
+.dark .progress-text {
+    color: #999;
+}
+
+/* Ajustes adicionales para mejorar la legibilidad en modo oscuro */
+.dark .achievements-modal {
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.1);
+}
+
+.dark .achievements-list li {
+    border: 1px solid #3a3a3c;
+}
+
+.dark .level-display {
+    color: #ffffff;
+}
+
+.dark .pagination-controls span {
+    color: #ffffff;
+}
+
+.achievement-points {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: 15px;
+    border-radius: 15px;
+    background-color: #e0e0e0;
+    padding: 1px 5px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.points-star {
+    color: #c5a800; 
+}
+
+.dark .achievement-points {
+    background-color: #3a3a3c;
+}
+
+.dark .points-star {
+    color: #ffd700;
+}

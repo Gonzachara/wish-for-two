@@ -1,0 +1,176 @@
+.biometric-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.biometric-modal-overlay.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.biometric-modal {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 400px;
+    width: 90%;
+    transform: scale(0.9);
+    opacity: 0;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.biometric-modal.visible {
+    transform: scale(1);
+    opacity: 1;
+}
+
+.biometric-modal__close-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #666;
+}
+
+.biometric-modal__title {
+    font-size: 24px;
+    margin-bottom: 16px;
+    color: #333;
+}
+
+.biometric-modal__description {
+    font-size: 16px;
+    margin-bottom: 24px;
+    color: #666;
+}
+
+.biometric-modal__options {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 24px;
+}
+
+.biometric-modal__option-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.biometric-modal__option-btn.selected {
+    border-color: #007bff;
+    background-color: #e6f2ff;
+}
+
+.biometric-modal__option-btn span {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.biometric-modal__confirmation {
+    margin-top: 24px;
+}
+
+.biometric-modal__instructions {
+    font-size: 14px;
+    margin-bottom: 16px;
+    color: #666;
+}
+
+.biometric-modal__confirm-btn, .biometric-modal__cancel-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.biometric-modal__confirm-btn {
+    background-color: #007bff;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.biometric-modal__confirm-btn:hover {
+    background-color: #0056b3;
+}
+
+.biometric-modal__cancel-btn {
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.biometric-modal__cancel-btn:hover {
+    background-color: #e2e6ea;
+}
+
+.biometric-modal__error {
+    color: #dc3545;
+    font-size: 14px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+/* Estilos para el modo oscuro */
+.dark .biometric-modal {
+    background-color: #333;
+}
+
+.dark .biometric-modal__title {
+    color: #fff;
+}
+
+.dark .biometric-modal__description,
+.dark .biometric-modal__instructions {
+    color: #ccc;
+}
+
+.dark .biometric-modal__option-btn {
+    border-color: #555;
+    background-color: #444;
+}
+
+.dark .biometric-modal__option-btn.selected {
+    border-color: #0056b3;
+    background-color: #004085;
+}
+
+.dark .biometric-modal__confirm-btn {
+    background-color: #0056b3;
+}
+
+.dark .biometric-modal__confirm-btn:hover {
+    background-color: #003d80;
+}
+
+.dark .biometric-modal__cancel-btn {
+    background-color: #444;
+    color: #fff;
+}
+
+.dark .biometric-modal__cancel-btn:hover {
+    background-color: #555;
+}
+
+.dark .biometric-modal__error {
+    color: #f8d7da;
+}

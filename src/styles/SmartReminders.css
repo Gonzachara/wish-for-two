@@ -1,0 +1,244 @@
+.smart-reminder-button {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #007aff;
+    border: none;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.smart-reminder-button svg {
+    color: white;
+}
+
+.smart-reminders-popup {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    z-index: 1001;
+    width: 350px;
+    max-height: 80vh;
+    overflow-y: auto;
+    transform-origin: top right;
+    display: flex;
+    flex-direction: column;
+}
+
+.smart-reminders-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.smart-reminders-header h3 {
+    display: flex;
+    align-items: center;
+    color: #333;
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.smart-reminders-header h3 svg {
+    margin-right: 10px;
+    color: #007aff;
+}
+
+.smart-reminders-header .close-button {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #ff3b30 !important;
+    transition: color 0.3s ease;
+}
+
+.smart-reminders-header .close-button:hover {
+    color: #cc2f26;
+}
+
+.reminders-list {
+    margin-bottom: 15px;
+}
+
+.reminder-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 1px solid #e0e0e0;
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.reminder-item.deleting {
+    animation: fadeOutRight 0.3s ease forwards;
+}
+
+.reminder-item:hover {
+    background-color: #e9ecef;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.reminder-item svg {
+    margin-right: 15px;
+    color: #007aff;
+    flex-shrink: 0;
+}
+
+.reminder-item span {
+    font-size: 0.95rem;
+    color: #333;
+    flex-grow: 1;
+    margin-right: 25px;
+}
+
+.delete-reminder {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: #999;
+    transition: color 0.3s ease;
+}
+
+.delete-reminder:hover {
+    color: #ff3b30;
+}
+
+.delete-all-reminders {
+    background-color: #ff3b30;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    align-self: center;
+    margin-top: 10px;
+}
+
+.delete-all-reminders:hover {
+    background-color: #ff2d20;
+}
+
+.no-reminders {
+    text-align: center;
+    color: #999;
+    font-size: 1rem;
+    margin-top: 20px;
+}
+
+/* Estilos para modo oscuro */
+.dark .smart-reminder-button {
+    background-color: #0a84ff;
+}
+
+.dark .smart-reminders-popup {
+    background-color: #1c1c1e;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.dark .smart-reminders-header {
+    border-bottom-color: #2c2c2e;
+}
+
+.dark .smart-reminders-header h3 {
+    color: #fff;
+}
+
+.dark .smart-reminders-header .close-button {
+    color: #666;
+}
+
+.dark .smart-reminders-header .close-button:hover {
+    color: #fff;
+}
+
+.dark .reminder-item {
+    background-color: #2c2c2e;
+    border-color: #3a3a3c;
+}
+
+.dark .reminder-item:hover {
+    background-color: #3a3a3c;
+}
+
+.dark .reminder-item span {
+    color: #e0e0e0;
+}
+
+.dark .delete-reminder:hover {
+    color: #ff453a;
+}
+
+.dark .delete-all-reminders {
+    background-color: #ff453a;
+}
+
+.dark .delete-all-reminders:hover {
+    background-color: #ff3b30;
+}
+
+.dark .no-reminders {
+    color: #666;
+}
+
+@keyframes fadeOutRight {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+}
+
+.reminders-list.deleting-all .reminder-item {
+    animation: fadeOutRight 0.5s ease forwards;
+}
+
+.reminders-list.deleting-all .reminder-item:nth-child(1) { animation-delay: 0s; }
+.reminders-list.deleting-all .reminder-item:nth-child(2) { animation-delay: 0.1s; }
+.reminders-list.deleting-all .reminder-item:nth-child(3) { animation-delay: 0.2s; }
+.reminders-list.deleting-all .reminder-item:nth-child(4) { animation-delay: 0.3s; }
+.reminders-list.deleting-all .reminder-item:nth-child(5) { animation-delay: 0.4s; }
+
+/* Animación para borrar todas las notificaciones */
+@keyframes fadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+.reminders-list.deleting-all {
+    animation: fadeOut 0.5s ease-out forwards;
+}

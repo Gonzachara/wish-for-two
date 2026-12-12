@@ -1,0 +1,135 @@
+.custom-toast-container {
+    background-color: #f8f8f8;
+    border-radius: 10px;
+    padding: 15px;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.custom-toast-content {
+    text-align: center;
+}
+
+.custom-toast-buttons {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+}
+
+.custom-toast-button {
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.confirm-button {
+    background-color: #007aff;
+    color: white;
+}
+
+.confirm-button:hover {
+    background-color: #0056b3;
+}
+
+.cancel-button {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.cancel-button:hover {
+    background-color: #c7c7c7;
+}
+
+/* Estilos para los toasts de Reminders.js */
+.Toastify__toast-container {
+    z-index: 9999;
+}
+
+.Toastify__toast {
+    background-color: #f8f8f8;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.Toastify__toast-body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    color: #333;
+}
+
+.Toastify__toast--success,
+.Toastify__toast--error,
+.Toastify__toast--warn,
+.Toastify__toast--info {
+    background-color: #f8f8f8;
+}
+
+.Toastify__toast--success .Toastify__toast-icon {
+    color: #4caf50;
+}
+
+.Toastify__toast--error .Toastify__toast-icon {
+    color: #f44336;
+}
+
+.Toastify__toast--warn .Toastify__toast-icon {
+    color: #ff9800;
+}
+
+.Toastify__toast--info .Toastify__toast-icon {
+    color: #007aff;
+}
+
+.Toastify__close-button {
+    color: #8e8e93;
+    opacity: 1;
+}
+
+.Toastify__progress-bar {
+    background-color: rgba(0, 122, 255, 0.7);
+}
+
+.Toastify__toast-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.toast-buttons {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.toast-button {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.toast-button-confirm {
+    background-color: #007aff;
+    color: white;
+}
+
+.toast-button-confirm:hover {
+    background-color: #0056b3;
+}
+
+.toast-button-cancel {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.toast-button-cancel:hover {
+    background-color: #c7c7c7;
+}

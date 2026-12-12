@@ -1,0 +1,597 @@
+/* Tema Neón */
+.neon {
+    background-color: #0c0c0c;
+    color: #fff;
+}
+
+.neon * {
+    transition: all 0.3s ease;
+}
+
+.neon .page {
+    background-color: #0c0c0c;
+}
+
+.neon .page-title {
+    color: #0ff;
+    text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff;
+}
+
+.neon .auth-page {
+    background-color: #0c0c0c;
+}
+
+.neon .auth-title {
+    color: #f0f;
+    text-shadow: 0 0 10px #f0f, 0 0 20px #f0f, 0 0 30px #f0f;
+}
+
+.neon .auth-input {
+    background-color: #1c1c1e;
+    color: #fff;
+    border: 1px solid #0ff;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .auth-button.primary {
+    background-color: #f0f;
+    color: #fff;
+    box-shadow: 0 0 10px #f0f, 0 0 20px #f0f;
+}
+
+.neon .auth-button.primary:hover {
+    background-color: #ff00ff;
+    box-shadow: 0 0 15px #f0f, 0 0 30px #f0f;
+}
+
+.neon .auth-button.google {
+    background-color: #1c1c1e;
+    color: #fff;
+    border: 1px solid #0ff;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .auth-button.google:hover {
+    background-color: #2c2c2e;
+    box-shadow: 0 0 15px #0ff;
+}
+
+.neon .auth-button.secondary {
+    color: #0ff;
+    text-shadow: 0 0 10px #0ff;
+}
+
+.neon .auth-button.secondary:hover {
+    color: #00ffff;
+    text-shadow: 0 0 15px #0ff;
+}
+
+.neon .navigation {
+    background-color: #1c1c1e;
+    border-top: 1px solid #0ff;
+    box-shadow: 0 -5px 10px rgba(0, 255, 255, 0.3);
+}
+
+.neon .nav-item {
+    color: #fff;
+}
+
+.neon .nav-item.active {
+    color: #0ff;
+    text-shadow: 0 0 10px #0ff;
+}
+
+.neon .button {
+    background-color: #f0f;
+    color: #fff;
+    box-shadow: 0 0 10px #f0f, 0 0 20px #f0f;
+}
+
+.neon .button:hover {
+    background-color: #ff00ff;
+    box-shadow: 0 0 15px #f0f, 0 0 30px #f0f;
+}
+
+.neon .input {
+    background-color: #1c1c1e;
+    color: #fff;
+    border: 1px solid #0ff;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .input::placeholder {
+    color: #4a4a4a;
+}
+
+.neon .input-icon {
+    color: #0ff !important;
+}
+
+.neon .custom-date-input input {
+    background-color: #1c1c1e;
+    color: #fff;
+    border: 1px solid #0ff;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .list-icon,
+.neon .title-icon {
+    color: #0ff;
+}
+
+.neon .tutorial-button {
+    background-color: transparent !important;
+    color: #0ff !important;
+    border: 1px solid #0ff !important;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .tutorial-button:hover {
+    background-color: rgba(0, 255, 255, 0.1) !important;
+    box-shadow: 0 0 15px #0ff;
+}
+
+.neon .rewards-button {
+    background-color: #f0f;
+    color: #fff;
+    box-shadow: 0 0 10px #f0f, 0 0 20px #f0f;
+}
+
+.neon .rewards-button:hover {
+    background-color: #ff00ff;
+    box-shadow: 0 0 15px #f0f, 0 0 30px #f0f;
+}
+
+.neon .back-button {
+    color: #0ff;
+    text-shadow: 0 0 10px #0ff;
+}
+
+.neon .back-button:hover {
+    background-color: rgba(0, 255, 255, 0.1);
+}
+
+/* Estilos adicionales para otros componentes */
+.neon .frame-store {
+    background-color: #1c1c1e;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .frame-card {
+    background-color: #2c2c2e;
+    box-shadow: 0 0 10px #f0f;
+}
+
+.neon .frame-name {
+    color: #0ff;
+}
+
+.neon .frame-price {
+    color: #f0f;
+}
+
+.neon .frame-button {
+    background-color: #f0f;
+    color: #fff;
+    box-shadow: 0 0 10px #f0f;
+}
+
+.neon .frame-button:hover {
+    background-color: #ff00ff;
+    box-shadow: 0 0 15px #f0f;
+}
+
+.neon .tab-button {
+    color: #fff;
+}
+
+.neon .tab-button.active {
+    color: #0ff;
+    border-bottom-color: #0ff;
+    text-shadow: 0 0 10px #0ff;
+}
+
+.neon .notification-preferences {
+    background-color: #1c1c1e;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .notification-option {
+    background-color: #2c2c2e;
+}
+
+.neon .notification-option:hover {
+    background-color: #3c3c3e;
+}
+
+.neon .reward-card {
+    background-color: #1c1c1e;
+    box-shadow: 0 0 10px #f0f;
+}
+
+.neon .reward-name {
+    color: #0ff;
+}
+
+.neon .reward-description {
+    color: #ccc;
+}
+
+.neon .reward-points {
+    color: #f0f;
+}
+
+.neon .reward-button {
+    background-color: #f0f;
+    color: #fff;
+    box-shadow: 0 0 10px #f0f;
+}
+
+.neon .reward-button:hover {
+    background-color: #ff00ff;
+    box-shadow: 0 0 15px #f0f;
+}
+
+/* Ajustes para modales y otros componentes */
+.neon .ios-modal {
+    background-color: #1c1c1e;
+    box-shadow: 0 0 20px #0ff;
+}
+
+.neon .ios-input {
+    background-color: #2c2c2e;
+    color: #fff;
+    border: 1px solid #0ff;
+}
+
+.neon .ios-button {
+    background-color: #f0f;
+    color: #fff;
+    box-shadow: 0 0 10px #f0f;
+}
+
+.neon .ios-button:hover {
+    background-color: #ff00ff;
+    box-shadow: 0 0 15px #f0f;
+}
+
+.neon .ios-tag {
+    background-color: #2c2c2e;
+    color: #0ff;
+    box-shadow: 0 0 5px #0ff;
+}
+
+.neon .ios-tag-remove {
+    color: #f0f;
+}
+
+.neon .comments-modal {
+    background-color: #1c1c1e;
+    box-shadow: 0 0 20px #0ff;
+}
+
+.neon .comment {
+    background-color: #2c2c2e;
+    box-shadow: 0 0 5px #0ff;
+}
+
+.neon .comment-textarea,
+.neon .comment-select {
+    background-color: #2c2c2e;
+    color: #fff;
+    border: 1px solid #0ff;
+}
+
+.neon .delete-comment-button {
+    color: #f0f;
+}
+
+.neon .Toastify__toast {
+    background-color: #1c1c1e;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .Toastify__toast-body {
+    color: #fff;
+}
+
+.neon .custom-toast-button {
+    background-color: #f0f;
+    color: #fff;
+    box-shadow: 0 0 10px #f0f;
+}
+
+.neon .custom-toast-button:hover {
+    background-color: #ff00ff;
+    box-shadow: 0 0 15px #f0f;
+}
+
+.neon .wishlist-container {
+    background-color: #1c1c1e;
+    box-shadow: 0 0 20px #0ff;
+}
+
+.neon .event-card {
+    background-color: #2c2c2e;
+    border: 1px solid #0ff;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .event-title {
+    color: #0ff;
+    text-shadow: 0 0 5px #0ff;
+}
+
+.neon .event-date {
+    color: #f0f;
+}
+
+.neon .event-description {
+    color: #ccc;
+}
+
+.neon .event-actions button {
+    background-color: #f0f;
+    color: #fff;
+    box-shadow: 0 0 5px #f0f;
+}
+
+.neon .event-actions button:hover {
+    background-color: #ff00ff;
+    box-shadow: 0 0 10px #f0f;
+}
+
+.neon .calendar-container {
+    background-color: #1c1c1e;
+    box-shadow: 0 0 20px #0ff;
+}
+
+.neon .react-calendar {
+    background-color: #2c2c2e;
+    border: 1px solid #0ff;
+}
+
+.neon .react-calendar__tile {
+    color: #fff;
+}
+
+.neon .react-calendar__tile--active {
+    background-color: #f0f;
+    box-shadow: 0 0 10px #f0f;
+}
+
+.neon .react-calendar__tile--now {
+    background-color: #0ff;
+    color: #000;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .search-input {
+    background-color: #2c2c2e;
+    color: #fff;
+    border: 1px solid #0ff;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .search-results {
+    background-color: #1c1c1e;
+    border: 1px solid #0ff;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .search-result-item {
+    border-bottom: 1px solid #0ff;
+}
+
+.neon .search-result-item:hover {
+    background-color: #2c2c2e;
+}
+
+.neon .profile-container {
+    background-color: #1c1c1e;
+    box-shadow: 0 0 20px #0ff;
+}
+
+.neon .profile-image {
+    border: 2px solid #0ff;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .profile-name {
+    color: #0ff;
+    text-shadow: 0 0 5px #0ff;
+}
+
+.neon .profile-bio {
+    color: #ccc;
+}
+
+.neon .profile-stats {
+    background-color: #2c2c2e;
+    border: 1px solid #0ff;
+}
+
+.neon .stat-value {
+    color: #f0f;
+}
+
+.neon .collaborate-container {
+    background-color: #1c1c1e;
+    box-shadow: 0 0 20px #0ff;
+}
+
+.neon .collaborate-item {
+    background-color: #2c2c2e;
+    border: 1px solid #0ff;
+}
+
+.neon .collaborate-item:hover {
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .collaborate-title {
+    color: #0ff;
+}
+
+.neon .collaborate-description {
+    color: #ccc;
+}
+
+.neon .collaborate-button {
+    background-color: #f0f;
+    color: #fff;
+    box-shadow: 0 0 5px #f0f;
+}
+
+.neon .collaborate-button:hover {
+    background-color: #ff00ff;
+    box-shadow: 0 0 10px #f0f;
+}
+
+.neon .theme-toggle, .neon .neon-theme-toggle {
+    background-color: #2c2c2e;
+    color: #0ff;
+    border: 1px solid #0ff;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .theme-toggle:hover, .neon .neon-theme-toggle:hover {
+    background-color: #3c3c3e;
+    box-shadow: 0 0 15px #0ff;
+}
+
+.neon .profile-form {
+    background-color: #1c1c1e;
+    box-shadow: 0 0 20px #0ff;
+}
+
+.neon .profile-form input {
+    background-color: #2c2c2e;
+    color: #fff;
+    border: 1px solid #0ff;
+}
+
+.neon .invitations-section {
+    background-color: #1c1c1e;
+    box-shadow: 0 0 20px #0ff;
+}
+
+.neon .section-title {
+    color: #0ff;
+}
+
+.neon .invitation-card {
+    background-color: #2c2c2e;
+    border: 1px solid #0ff;
+}
+
+.neon .nav {
+    background-color: #1c1c1e;
+    box-shadow: 0 0 20px #0ff;
+}
+
+.neon .nav-link.active {
+    color: #0ff;
+    text-shadow: 0 0 10px #0ff;
+}
+
+.neon .nav-link {
+    color: #fff;
+}
+
+.neon .next-event {
+    background-color: #2c2c2e;
+    border: 1px solid #0ff;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.neon .next-event-title {
+    color: #0ff;
+}
+
+.neon .action-button {
+    background-color: #1c1c1e;
+    color: #fff;
+    box-shadow: 0 0 5px #f0f;
+}
+
+.neon .action-button:hover {
+    background-color: #ff00ff;
+    
+}
+
+.neon .reminders-container {
+    background-color: #1c1c1e;
+    box-shadow: 0 0 20px #0ff;
+}
+
+.neon .ios-page-title {
+    color: #0ff;
+    text-shadow: 0 0 10px #0ff;
+}
+
+.neon .ios-page-subtitle {
+    color: #ccc;
+}
+
+.neon .generate-link-button {
+    background-color: #f0f;
+    color: #fff;
+    box-shadow: 0 0 5px #f0f;
+}
+
+.neon .generate-link-button:hover {
+    background-color: #ff00ff;
+    box-shadow: 0 0 10px #f0f, 0 0 20px #f0f;
+}
+
+.neon .ios-button-reminder {
+    background-color: #f0f;
+    color: #fff;
+    box-shadow: 0 0 5px #f0f;
+}
+
+.neon .ios-button-reminder:hover {
+    background-color: #ff00ff;
+    box-shadow: 0 0 10px #f0f, 0 0 20px #f0f;
+}
+
+.neon .ios-button-danger {
+    background-color: #ff0000;
+    color: #fff;
+    box-shadow: 0 0 5px #ff0000;
+}
+
+.neon .ios-button-danger:hover {
+    color: #990014;
+}
+
+.neon .input {
+    background-color: #2c2c2e !important;
+    color: #fff !important;
+}
+
+.neon .input::placeholder {
+    color: #5c626d !important;
+}
+
+.neon .input-icon {
+    color: #0ff !important;
+}
+
+.neon .input-icon::placeholder {
+    color: #4a4a4a !important;
+}
+
+.neon .profile-level {
+    color: #0ff !important;
+}
+
+.neon label {
+    color: #f0f !important;
+}
+
+.neon .profile-image-input {
+    background-color: #0ff !important;
+    color: #fff !important;
+}

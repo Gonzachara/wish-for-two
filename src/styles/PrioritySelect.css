@@ -1,0 +1,41 @@
+.priority-select-wrapper {
+    position: relative;
+}
+.priority-select {
+    padding-left: 60px !important;
+    border: none !important;
+    color: #6b7280 !important;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+.priority-circle {
+    position: absolute;
+    left: 38px !important;
+    top: 40% !important;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+.priority-option {
+    display: flex;
+    align-items: center;
+}
+.priority-option::before {
+    content: '';
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+.priority-option[value="Baja"]::before {
+    background-color: #4CAF50;
+}
+.priority-option[value="Media"]::before {
+    background-color: #FFC107;
+}
+.priority-option[value="Alta"]::before {
+    background-color: #F44336;
+}

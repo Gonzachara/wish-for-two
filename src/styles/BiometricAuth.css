@@ -1,0 +1,71 @@
+.biometric-auth-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f5f5f5;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.biometric-auth-container.animate {
+    opacity: 1;
+}
+
+.biometric-auth-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transform: scale(0.9);
+    transition: transform 0.5s ease-in-out;
+}
+
+.biometric-auth-container.animate .biometric-auth-content {
+    transform: scale(1);
+}
+
+.biometric-auth-content h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.biometric-auth-content svg {
+    margin-bottom: 20px;
+    color: #007aff;
+}
+
+.biometric-auth-content p {
+    font-size: 16px;
+    color: #666;
+    text-align: center;
+}
+
+.error-message {
+    color: #ff3b30;
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Estilos para modo oscuro */
+@media (prefers-color-scheme: dark) {
+    .biometric-auth-container {
+        background-color: #1c1c1e;
+    }
+
+    .biometric-auth-content {
+        background-color: #2c2c2e;
+    }
+
+    .biometric-auth-content h2 {
+        color: #ffffff;
+    }
+
+    .biometric-auth-content p {
+        color: #a8a8a8;
+    }
+}
